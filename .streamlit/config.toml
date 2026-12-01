@@ -1,0 +1,13 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+runOnSave = true
+
+[theme]
+base = "light"
+primaryColor = "#E9478B"
+backgroundColor = "#FFF2F6"
+secondaryBackgroundColor = "#FFFAFC"
+textColor = "#35445E"
+font = "sans serif"

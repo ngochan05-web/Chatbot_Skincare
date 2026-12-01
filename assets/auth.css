@@ -1,0 +1,73 @@
+/* Account routes only. Artwork contains robot/decorations, no logo, form or text. */
+[data-testid="stApp"]:has(.st-key-auth_layout){background-color:#ffeaf4;background-image:var(--page-art);background-size:cover;background-position:center center;background-repeat:no-repeat;background-attachment:fixed}
+#stMain:has(.st-key-auth_layout){overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior:contain}
+#stMain:has(.st-key-auth_layout) [data-testid="stMainBlockContainer"]{padding:20px 48px!important;min-height:100dvh}
+.st-key-auth_layout{width:100%!important;max-width:1500px!important;margin:0 auto}
+.st-key-auth_layout>[data-testid="stHorizontalBlock"],.st-key-auth_layout>[data-testid="stLayoutWrapper"]>[data-testid="stHorizontalBlock"]{gap:70px;align-items:center;min-height:calc(100dvh - 40px)}
+.st-key-auth_layout [data-testid="stColumn"]:has(.st-key-auth_art){align-self:flex-start;padding-top:60px}
+.st-key-auth_art{text-align:center;padding:0}
+.auth-brand{max-width:550px;margin:0 auto 12px;line-height:0}.auth-brand img{display:block;width:100%;height:auto;object-fit:contain;background:transparent;mix-blend-mode:normal;opacity:1;border:0;box-shadow:none}
+.auth-brand-tagline{font:700 25px/1.45 Cambria,Georgia,serif;color:#ef4a98;margin:0 auto 14px;text-align:center}.auth-brand-description{font:21px/1.4 Cambria,Georgia,serif;color:#445980;text-align:center}
+.st-key-auth_panel{position:relative;width:100%!important;max-width:650px!important;margin:0 auto;padding:22px 36px;background:#fffafbd9;border:1px solid #ffbddb;border-radius:28px;box-shadow:0 5px 18px #e77fac30,inset 0 1px 1px #fff;gap:10px!important}
+.st-key-auth_panel:has(.st-key-login_identity){min-height:510px;justify-content:center}
+.st-key-auth_panel [data-testid="stVerticalBlock"]{gap:10px!important}
+.st-key-auth_heading{margin:0 0 6px;padding:0!important}.auth-heading-block{display:flex;flex-direction:column;align-items:center;gap:8px}.auth-leaf{height:30px;text-align:center}.auth-leaf img{width:44px;height:30px;object-fit:contain}
+.st-key-auth_panel h1{font:700 34px/1.2 Cambria,Georgia,serif!important;color:#ed519a!important;text-align:center;margin:0!important;padding:0!important}.auth-caption{font:17px/1.4 Cambria,Georgia,serif;color:#45577e;text-align:center}
+.st-key-auth_panel::before,.st-key-auth_panel::after{content:"";position:absolute;right:6px;width:78px;height:96px;background:var(--auth-foliage) center/contain no-repeat;opacity:.25;pointer-events:none}.st-key-auth_panel::before{top:6px}.st-key-auth_panel::after{bottom:6px;transform:rotate(180deg)}
+.st-key-auth_panel [data-testid="stForm"]{padding:0!important;border:0!important}
+.st-key-auth_panel [data-testid="stTextInput"]{min-width:0;margin:0!important}.st-key-auth_panel [data-testid="stWidgetLabel"]{position:static!important;margin:0 0 3px!important;min-height:18px}.st-key-auth_panel label p{font:15px/1.3 Cambria,Georgia,serif!important;color:#45577e}
+.st-key-auth_panel [data-testid="stTextInputRootElement"]{min-height:48px;border:1px solid #ffcbe2!important;border-radius:18px!important;background:#fffdfde8!important;box-shadow:0 2px 5px #e7a1c019;align-items:center}
+.st-key-auth_panel input{height:46px;min-height:46px;padding:8px 10px!important;border:0!important;border-radius:18px!important;background:transparent!important;font:16px/1.4 Cambria,Georgia,serif!important;color:#354b6e!important;min-width:0}
+/* Chrome autofill paints a UA !important background on the input itself.
+   Paint only the username interior; leave its wrapper and password unchanged. */
+.st-key-login_identity input:-webkit-autofill,
+.st-key-login_identity input:-webkit-autofill:hover,
+.st-key-login_identity input:-webkit-autofill:focus{
+    -webkit-box-shadow:0 0 0 1000px #fffdfd inset!important;
+    box-shadow:0 0 0 1000px #fffdfd inset!important;
+    -webkit-text-fill-color:#354b6e!important;
+    caret-color:#354b6e;
+}
+.st-key-auth_panel [data-testid="stIconMaterial"]{font-size:25px;color:#f04498}.st-key-auth_panel [data-testid="stTextInput"] button{min-height:40px!important;background:transparent!important;border:0!important}.st-key-auth_panel [data-testid="stTextInput"] button [data-testid="stIconMaterial"]{color:#77809a}
+.st-key-auth_panel [data-testid="stFormSubmitButton"] button{height:50px;min-height:50px!important;width:100%;border:1px solid #ffb4d6!important;border-radius:25px!important;background:linear-gradient(#ff8fc5,#e74291)!important;box-shadow:0 4px 10px #e771a82a!important}
+.st-key-auth_panel [data-testid="stFormSubmitButton"] button p,.st-key-auth_panel [data-testid="stFormSubmitButton"] button [data-testid="stIconMaterial"]{font-size:19px!important;color:white!important}
+.st-key-auth_panel [data-testid="stCaptionContainer"] p{font-size:14px;color:#667894;line-height:1.3;margin:0}
+.st-key-submit_login,.st-key-submit_register{margin-top:6px}.st-key-switch_login button,.st-key-switch_register button,.st-key-back_chat button{width:100%;justify-content:center;background:transparent!important;border:0!important;box-shadow:none!important;min-height:28px!important;padding:2px!important}
+.st-key-switch_login button p,.st-key-switch_register button p{font:16px/1.4 Cambria,Georgia,serif!important;color:#ed368e!important;text-decoration:underline;text-underline-offset:3px}.st-key-back_chat button p{font-size:15px!important;color:#5f7090!important}
+/* Only Streamlit's form-entry hint; labels, error messages and password controls remain visible. */
+.st-key-auth_panel [data-testid="InputInstructions"]{display:none!important}
+.st-key-auth_panel [data-testid="stAlert"]{padding:10px 12px}.st-key-auth_panel [data-testid="stAlert"] p{font-size:16px;line-height:1.4}
+@media(min-width:1100px) and (max-width:1600px) and (min-resolution:1.2dppx){
+#stMain:has(.st-key-auth_layout) [data-testid="stMainBlockContainer"]{padding:16px 48px!important}.st-key-auth_layout{max-width:1300px!important}.st-key-auth_panel{max-width:530px!important;padding:22px 32px}.st-key-auth_panel:has(.st-key-login_identity){min-height:500px}.st-key-auth_layout>[data-testid="stHorizontalBlock"],.st-key-auth_layout>[data-testid="stLayoutWrapper"]>[data-testid="stHorizontalBlock"]{gap:55px;min-height:calc(100dvh - 32px)}.st-key-auth_layout [data-testid="stColumn"]:has(.st-key-auth_art){padding-top:56px}.auth-brand{max-width:450px}.auth-brand-tagline{font-size:21px}.auth-brand-description{font-size:18px}.st-key-auth_panel h1{font-size:34px!important}.auth-caption{font-size:17px}.st-key-auth_panel input{font-size:16px!important}.st-key-auth_panel label p{font-size:15px!important}}
+@media(max-width:1000px){#stMain:has(.st-key-auth_layout) [data-testid="stMainBlockContainer"]{padding:24px!important}.st-key-auth_layout>[data-testid="stHorizontalBlock"],.st-key-auth_layout>[data-testid="stLayoutWrapper"]>[data-testid="stHorizontalBlock"]{flex-wrap:wrap;min-height:0;gap:24px}.st-key-auth_layout [data-testid="stColumn"]:has(.st-key-auth_art){width:100%!important;flex:1 1 100%!important;padding-top:0}.st-key-auth_art{padding-bottom:0}.auth-brand{max-width:330px}.auth-brand-description{display:none}.auth-brand-tagline{font-size:20px}.st-key-auth_layout [data-testid="stColumn"]:has(.st-key-auth_panel){width:100%!important;flex:1 1 100%!important}.st-key-auth_panel{max-width:600px!important;padding:28px}.st-key-auth_panel:has(.st-key-login_identity){min-height:0}.st-key-auth_panel h1{font-size:34px!important}.auth-caption{font-size:17px}}
+@media(max-width:550px){.st-key-auth_panel{padding:24px 18px;border-radius:24px}.auth-brand{max-width:260px}.auth-brand-tagline{font-size:17px}.st-key-auth_panel h1{font-size:34px!important}.st-key-auth_panel input{font-size:17px!important}}
+
+.auth-field-error{font:14px/1.3 Cambria,Georgia,serif;color:#c52d61;padding:0;margin:0 0 3px;min-height:18px;overflow-wrap:anywhere}.st-key-auth_panel [data-testid="stEmpty"]{display:none}
+@media(max-width:650px){.st-key-auth_panel [data-testid="stForm"] [data-testid="stHorizontalBlock"]{flex-wrap:wrap}.st-key-auth_panel [data-testid="stForm"] [data-testid="stColumn"]{flex:1 1 100%!important;width:100%!important}}
+
+.st-key-auth_panel [data-testid="stCaptionContainer"]{min-height:20px;flex-shrink:0}.st-key-auth_panel [data-testid="stForm"] [data-testid="stLayoutWrapper"]{flex-shrink:0}
+
+/* Recovery links share the existing account form's typography and palette. */
+.st-key-forgot_password button,.st-key-recovery_back button{width:100%;justify-content:center;background:transparent!important;border:0!important;box-shadow:none!important;min-height:28px!important;padding:2px!important}
+.st-key-forgot_password button p,.st-key-recovery_back button p{font:16px/1.4 Cambria,Georgia,serif!important;color:#ed368e!important;text-decoration:underline;text-underline-offset:3px}
+.recovery-note{font:14px/1.5 "Segoe UI",Tahoma,sans-serif;color:#667894;margin:0 0 4px;white-space:normal;overflow-wrap:anywhere}
+
+/* Compact recovery view: keep every field in the viewport without scaling. */
+.st-key-auth_panel:has(.st-key-recover_method){padding:18px 30px;gap:6px!important}
+.st-key-auth_panel:has(.st-key-recover_method) [data-testid="stVerticalBlock"]{gap:6px!important}
+.st-key-auth_panel:has(.st-key-recover_method) .recovery-note{font-size:13px;line-height:1.35;margin:0}
+.st-key-auth_panel:has(.st-key-recover_method) .auth-leaf{display:none}
+.st-key-auth_panel:has(.st-key-recover_method) h1{font-size:28px!important}
+.st-key-auth_panel:has(.st-key-recover_method) .auth-caption{font-size:15px;line-height:1.3}
+.st-key-auth_panel:has(.st-key-recover_method) [data-testid="stTextInputRootElement"]{min-height:40px}
+.st-key-auth_panel:has(.st-key-recover_method) input{height:38px;min-height:38px}
+.st-key-auth_panel:has(.st-key-recover_method) [data-testid="stFormSubmitButton"] button{height:42px;min-height:42px!important}
+.st-key-recover_resend button,.st-key-recover_other_email button{min-height:26px!important;padding:2px 8px!important;background:transparent!important;border:0!important;box-shadow:none!important}
+.st-key-recover_resend button p,.st-key-recover_other_email button p{font-size:14px!important;color:#d73583!important}
+@media(max-width:1000px){
+.st-key-auth_layout:has(.st-key-recover_method)>[data-testid="stHorizontalBlock"],.st-key-auth_layout:has(.st-key-recover_method)>[data-testid="stLayoutWrapper"]>[data-testid="stHorizontalBlock"]{min-height:calc(100dvh - 32px);align-items:center;gap:0}
+.st-key-auth_layout:has(.st-key-recover_method) [data-testid="stColumn"]:has(.st-key-auth_art){display:none}
+#stMain:has(.st-key-recover_method) [data-testid="stMainBlockContainer"]{padding:16px!important;min-height:100dvh}
+.st-key-auth_panel:has(.st-key-recover_method){padding:18px;max-width:530px!important}
+}
+.st-key-auth_panel:has(.st-key-recover_method) [data-testid="stMarkdownContainer"] p{font:13px/1.35 "Segoe UI",Tahoma,sans-serif;color:#667894;margin:0}

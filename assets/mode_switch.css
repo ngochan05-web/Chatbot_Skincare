@@ -1,0 +1,8 @@
+/* The same two controls in admin chat and management. */
+:is(.st-key-active_management_mode,.st-key-open_admin,.st-key-active_chat_mode,.st-key-admin_to_chat) button{border-radius:30px!important;min-height:44px!important;padding:9px 16px!important;box-shadow:none!important;opacity:1!important}
+:is(.st-key-active_management_mode,.st-key-active_chat_mode) button{background:#ff40b5!important;border:1px solid #ff40b5!important;color:#fff!important}
+:is(.st-key-active_management_mode,.st-key-active_chat_mode) button p,
+:is(.st-key-active_management_mode,.st-key-active_chat_mode) [data-testid="stIconMaterial"]{color:#fff!important;font-weight:600!important}
+:is(.st-key-open_admin,.st-key-admin_to_chat) button{background:#fff7fc!important;border:1px solid #ffbfdf!important;color:#16436b!important}
+:is(.st-key-open_admin,.st-key-admin_to_chat) button p{color:#16436b!important}
+:is(.st-key-open_admin,.st-key-admin_to_chat) [data-testid="stIconMaterial"]{color:#f70092!important}

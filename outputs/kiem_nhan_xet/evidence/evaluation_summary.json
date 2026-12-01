@@ -1,0 +1,32 @@
+{
+  "release": "18ba61deb226",
+  "cases": 675,
+  "turns": 682,
+  "outputs_requiring_regrade": 0,
+  "historic_labels_transferred_by_id": 675,
+  "by_suite": {
+    "520": {
+      "khoa_cu": 479,
+      "nb_v1": 508
+    },
+    "140": {
+      "khoa_cu": 66,
+      "nb_v1": 130
+    },
+    "15": {
+      "khoa_cu": 15,
+      "nb_v1": 15
+    }
+  },
+  "statuses": {
+    "answered": 661,
+    "refused": 7,
+    "clarification": 14
+  },
+  "model_status": {
+    "ok": 672,
+    "not_used": 10
+  },
+  "fallback": 0,
+  "independent_reviewers": 0
+}

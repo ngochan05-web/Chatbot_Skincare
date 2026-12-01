@@ -1,0 +1,55 @@
+/* Only loaded for the data-management page. Empty catalog is intentional. */
+:is(.st-key-data_catalog,.st-key-catalog_structured){gap:14px!important;min-width:0}
+:is(.st-key-data_catalog,.st-key-catalog_structured) .admin-title{font-size:32px!important;padding-bottom:0!important}
+:is(.st-key-data_catalog,.st-key-catalog_structured) [data-testid="stHorizontalBlock"]{gap:18px}
+:is(.st-key-data_catalog,.st-key-catalog_structured) [data-testid="stColumn"]{min-width:0!important}
+.catalog-metric{height:100px;display:flex;align-items:center;gap:16px;padding:14px 18px;border-radius:18px;border:1px solid #ffd1e8;background:linear-gradient(120deg,#fff9fd,#ffe3f1);box-shadow:0 3px 8px #eaa1c024}
+.catalog-metric>.material-symbols-rounded{font-size:30px;color:#f00091;background:#ffcee9;border-radius:50%;padding:10px;flex-shrink:0}
+.catalog-metric-label{font:600 18px/1.3 Cambria,Georgia,serif;color:#e70088;margin-bottom:8px}.catalog-metric strong{font:600 19px/1.3 Cambria,Georgia,serif;color:#754b78}
+.catalog-metric.tone-1{background:linear-gradient(120deg,#faf6ff,#eee3ff)}.catalog-metric.tone-2{background:linear-gradient(120deg,#f8fbff,#e4f3ff)}.catalog-metric.tone-3{background:linear-gradient(120deg,#fafffc,#e7f8ef)}
+:is(.st-key-catalog_metrics,.st-key-catalog_structured_metrics){margin-bottom:8px}.st-key-catalog_filters{padding:0;margin:0}.st-key-catalog_filters [data-testid="stTextInputRootElement"],.st-key-catalog_filters [data-baseweb="select"]>div{min-height:42px;border-radius:14px;border-color:#ffc1e0;background:#fffafd}
+.st-key-catalog_filters input{font-size:16px}.st-key-catalog_refresh button{min-height:42px!important;height:42px!important;padding:6px 10px;border-radius:14px!important}.st-key-catalog_refresh button p{font-size:16px;white-space:nowrap}
+.st-key-catalog_table_ingredients,.st-key-catalog_table_products{border:1px solid #ffc8e2;border-radius:20px;background:#fffafdce;padding:14px 16px!important;gap:10px!important;min-width:0;box-shadow:0 3px 9px #e5a1bf20}
+.catalog-table-title{display:flex;align-items:center;gap:12px;font:700 25px/1.3 Cambria,Georgia,serif!important;color:#f00091!important;padding:0!important;margin:0!important}.catalog-table-title span{font-size:30px}
+.catalog-table-scroll{width:100%;max-width:100%;overflow-x:auto;border:1px solid #f9d4e5;border-radius:12px}
+.catalog-table{border-collapse:collapse;width:100%;min-width:900px;table-layout:auto;font-size:16px;color:#163b61}
+.catalog-table th{background:#ffdeef;color:#ea008b;text-align:left;font-family:Cambria,Georgia,serif;font-weight:700;white-space:nowrap}
+.catalog-table th,.catalog-table td{padding:9px 12px;border-right:1px solid #f5dce9;border-bottom:1px solid #f5dce9}
+.catalog-table .catalog-empty{height:82px;text-align:center;line-height:1.5;color:#5c6d88}.catalog-empty small{font-size:13px;color:#76859b}
+[class*="st-key-catalog_pager_"]{margin-top:0}[class*="st-key-catalog_pager_"] [data-testid="stHorizontalBlock"]{gap:8px;align-items:center;flex-wrap:nowrap!important}
+[class*="st-key-catalog_pager_"] button{min-height:30px!important;height:30px!important;padding:0 8px!important;border-radius:9px!important}
+[class*="st-key-catalog_pager_"] [data-testid="stCaptionContainer"] p{font-size:14px;line-height:1.4;margin:0}.catalog-page-number{text-align:center;white-space:nowrap;font:15px/30px 'Segoe UI',sans-serif;color:#de2088}
+@media(min-width:1100px) and (max-width:1600px) and (min-resolution:1.2dppx){
+:is(.st-key-data_catalog,.st-key-catalog_structured) .admin-title{font-size:27px!important}.catalog-metric{height:82px;padding:10px 12px;gap:10px}.catalog-metric-label{font-size:16px;margin-bottom:5px}.catalog-metric strong{font-size:16px}.catalog-metric>.material-symbols-rounded{font-size:24px;padding:8px}.catalog-table-title{font-size:22px!important}.catalog-table{font-size:14px}.catalog-table th,.catalog-table td{padding:7px 10px}.catalog-empty small{font-size:12px}.catalog-table .catalog-empty{height:64px}:is(.st-key-data_catalog,.st-key-catalog_structured){gap:12px!important}
+}
+
+/* Keep integrity feedback within its functional panel, above page decoration. */
+.st-key-admin_data_source_integrity_result{min-width:0;overscroll-behavior:contain;scrollbar-color:#e995bb #fff0f7}
+#stMain:has(.st-key-data_catalog) [data-testid="stMainBlockContainer"]{padding-bottom:76px!important}
+
+/* Data page only: prominent source counts above a bounded tab workspace. */
+#stMain:has(.st-key-data_workspace) [data-testid="stMainBlockContainer"]{padding-bottom:0!important}
+.st-key-data_workspace{height:calc(100dvh - var(--admin-top) - 16px)!important;max-height:calc(100dvh - var(--admin-top) - 16px)!important;flex:0 0 auto!important;display:grid!important;grid-template-columns:minmax(0,1fr);grid-template-rows:158px minmax(0,1fr);gap:12px!important;min-height:0;min-width:0}
+.st-key-data_workspace>*{min-height:0!important;min-width:0!important;width:100%!important}
+.st-key-data_workspace>[data-testid="stLayoutWrapper"]{height:100%}
+.st-key-data_catalog{height:158px!important;flex:0 0 auto!important;display:grid!important;grid-template-columns:minmax(0,1fr);grid-template-rows:40px 108px;gap:10px!important}
+.st-key-data_catalog>*{min-height:0!important;min-width:0!important}
+.st-key-data_catalog .admin-title{line-height:1.2;padding:0!important}
+.st-key-catalog_metrics{height:108px!important;margin-bottom:0}
+.st-key-catalog_metrics [data-testid="stHorizontalBlock"]{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px!important;height:108px}
+.st-key-catalog_metrics [data-testid="stColumn"]{width:100%!important;max-width:100%!important}
+.st-key-catalog_metrics .catalog-metric{height:108px!important;min-height:108px;max-height:108px;padding:16px 18px;gap:0}
+.st-key-catalog_metrics .catalog-metric-label{font-size:19px;line-height:1.2;margin-bottom:6px}
+.st-key-catalog_metrics .catalog-metric strong{display:block;font:700 35px/1.1 Cambria,Georgia,serif;color:#f00090}
+.st-key-catalog_metrics .tone-1 strong{color:#8654ee}.st-key-catalog_metrics .tone-2 strong{color:#049bfc}.st-key-catalog_metrics .tone-3 strong{color:#0bb66d}
+.st-key-data_workspace [data-testid="stTabs"]{height:100%;min-height:0;display:flex;flex-direction:column;gap:8px}
+.st-key-data_workspace [data-testid="stTabs"]>[role="tablist"]{flex-shrink:0}
+.st-key-data_workspace [role="tabpanel"]{flex:1 1 0;min-height:0;overflow:hidden}
+.st-key-data_workspace [role="tabpanel"]>[data-testid="stVerticalBlock"],.st-key-data_workspace [role="tabpanel"]>[data-testid="stVerticalBlock"]>[data-testid="stLayoutWrapper"]{height:100%!important;min-height:0!important}
+.st-key-data_source_scroll,.st-key-data_structured_scroll{height:100%!important;min-height:0!important;min-width:0!important;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-color:#e995bb #fff0f7;padding:0 8px 28px 0;flex:0 1 auto!important}
+.st-key-data_source_scroll>*,.st-key-data_structured_scroll>*{flex-shrink:0}
+@media(max-width:1400px){.st-key-catalog_metrics .catalog-metric-label{font-size:18px}}
+.st-key-data_source_scroll,.st-key-data_structured_scroll{padding-bottom:40px}
+/* The tab strip and panels share Streamlit's intermediate flex wrapper. */
+.st-key-data_workspace [data-testid="stTabs"]>div{height:100%;min-height:0;display:flex;flex-direction:column;flex:1 1 0}
+.st-key-data_workspace [role="tablist"]{flex:0 0 auto}

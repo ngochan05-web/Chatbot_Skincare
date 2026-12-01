@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="455" height="330" viewBox="0 0 455 330">
+<defs><filter id="soft"><feGaussianBlur stdDeviation="2.5"/></filter></defs>
+<g fill="white" filter="url(#soft)">
+<ellipse cx="177" cy="174" rx="88" ry="65"/><ellipse cx="176" cy="268" rx="64" ry="60"/>
+<ellipse cx="92" cy="218" rx="47" ry="24" transform="rotate(31 92 218)"/><ellipse cx="222" cy="260" rx="22" ry="39" transform="rotate(-18 222 260)"/>
+<circle cx="72" cy="187" r="23"/><ellipse cx="316" cy="277" rx="19" ry="29"/>
+<ellipse cx="55" cy="29" rx="38" ry="23" transform="rotate(-15 55 29)"/><ellipse cx="152" cy="64" rx="23" ry="34"/>
+<ellipse cx="284" cy="46" rx="30" ry="20" transform="rotate(25 284 46)"/><ellipse cx="38" cy="141" rx="15" ry="23"/>
+<ellipse cx="87" cy="129" rx="23" ry="22"/><circle cx="225" cy="88" r="16"/><circle cx="237" cy="116" r="13"/>
+<ellipse cx="291" cy="94" rx="14" ry="21"/><ellipse cx="345" cy="117" rx="43" ry="48" transform="rotate(22 345 117)"/>
+<ellipse cx="352" cy="199" rx="28" ry="31" transform="rotate(20 352 199)"/><ellipse cx="398" cy="169" rx="17" ry="32"/>
+<ellipse cx="365" cy="270" rx="32" ry="59" transform="rotate(20 365 270)"/>
+<ellipse cx="267" cy="267" rx="39" ry="48"/><ellipse cx="85" cy="288" rx="30" ry="35"/>
+<circle cx="396" cy="64" r="13"/><circle cx="298" cy="192" r="12"/><circle cx="321" cy="244" r="13"/>
+<circle cx="397" cy="309" r="12"/><circle cx="29" cy="265" r="13"/><circle cx="37" cy="206" r="11"/>
+</g></svg>

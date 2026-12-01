@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"></head><body><script>
+// A hidden Streamlit component. sessionStorage is scoped to this browser tab.
+const STORAGE_KEY = 'skincare_guest_tab_v1';
+let handled = '';
+function send(type, fields={}) { parent.postMessage({isStreamlitMessage:true,type,...fields}, '*'); }
+addEventListener('message', event => {
+  if (event.source !== parent || event.data.type !== 'streamlit:render') return;
+  const a = event.data.args || {};
+  const command = `${a.request}:${a.op}:${a.revision || ''}`;
+  if (handled === command) return;
+  handled = command;
+  const result = {request:a.request, op:a.op, revision:a.revision, ok:true};
+  try {
+    if (a.op === 'load') result.raw = sessionStorage.getItem(STORAGE_KEY);
+    else if (a.op === 'save') sessionStorage.setItem(STORAGE_KEY, a.snapshot);
+    else if (a.op === 'clear') sessionStorage.removeItem(STORAGE_KEY);
+    else throw new Error('Unknown command');
+  } catch (_) { result.ok = false; }
+  send('streamlit:setComponentValue', {value:result, dataType:'json'});
+});
+send('streamlit:componentReady', {apiVersion:1});
+send('streamlit:setFrameHeight', {height:0});
+</script></body></html>

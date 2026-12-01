@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "source": {
+    "path": "D:\\Chatbot2\\BỘ DỮ LIỆU ĐÃ LÀM SẠCH.xlsx",
+    "source_file": "BỘ DỮ LIỆU ĐÃ LÀM SẠCH.xlsx",
+    "sheet": "Dữ liệu 6 cột",
+    "header_row": 3,
+    "columns": [
+      "STT",
+      "CÂU HỎI GỐC",
+      "CÂU HỎI ĐÃ LÀM SẠCH",
+      "CÂU HỎI ĐÃ TÁCH TỪ",
+      "CÂU TRẢ LỜI GỐC",
+      "CÂU TRẢ LỜI ĐÃ LÀM SẠCH",
+      "CÂU TRẢ LỜI ĐÃ TÁCH TỪ"
+    ],
+    "question_column": "CÂU HỎI ĐÃ LÀM SẠCH",
+    "answer_column": "CÂU TRẢ LỜI ĐÃ LÀM SẠCH",
+    "question_column_index": 3,
+    "answer_column_index": 6,
+    "first_source_row": 4,
+    "last_source_row": 663,
+    "valid_pairs": 660,
+    "invalid_rows": [],
+    "empty_rows_after_header": 1,
+    "duplicate_pairs_extra_rows": 0,
+    "duplicate_questions_extra_rows": 1,
+    "sha256": "92331402671867bebee17240cbb5dcc887710640896e62ed48b0b741ce73ffa0",
+    "dataset_id": "11d2a86ff7a022ac27ed7cf1f52ffe7d595f36ca8c0cc90dd423c7a22f7de6e1"
+  },
+  "output": "D:\\Chatbot2\\reports\\dataset\\skincare_660_qa.json",
+  "total_records": 660,
+  "unique_ids": 660,
+  "exact_matches": 660,
+  "source_unchanged": true,
+  "id_rule": "qa_id hiện có: neo4j_integration.phase_a.read_excel",
+  "json_sha256": "35a2cff87104a46782e08cce700c88c4aec31cc8153122dc93e3240abe2c47f2"
+}
